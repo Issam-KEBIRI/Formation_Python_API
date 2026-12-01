@@ -89,4 +89,4 @@ Conception d'un pipeline complet d'extraction multi-API croisant les données de
 
 🌐 My Portfolio: *<https://issam-kebiri.github.io/>*
 
-🔗 Project Link: [https://github.com/issam-kebiri/UniversityProjects](https://github.com/issam-kebiri/Formation_Python_API)
+🔗 Project Link: [https://github.com/issam-kebiri/Formation_Python_API](https://github.com/issam-kebiri/Formation_Python_API)
